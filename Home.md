@@ -1,1 +1,39 @@
-Welcome to the Hotspots wiki!
+# 🧭 User Story: App Opens to a Landing Page
+
+**Story:**  
+> As a user, I can open the app and see a basic landing page.
+
+---
+
+## About the App
+Hotspots is a mobile application that allows users to capture and view photos tied to specific locations on a shared map.
+The concept is inspired by location-based social platforms like Snap Map, but designed for a localized environment — for example, a university campus.
+
+The goal is to provide a simple, interactive way for users to:
+
+See where activity is happening through a live heatmap.
+
+Tap on areas to view pictures shared by other users.
+
+Post their own images to contribute to the community map.
+
+The app is built using React Native (Expo) and currently targets Android devices through the Android Studio Emulator.
+
+---
+
+## Core Features (Planned)
+
+Interactive Campus Map
+> Displays hotspots of user activity using a heatmap overlay.
+> Tap on a location to view recent posts.
+
+Post Content
+> Users can post photos with a caption.
+> Posts are tied to the user’s geolocation.
+
+Bottom Navigation Bar
+> Quickly navigate between Map and Posts pages.
+> Persistent across the app.
+
+Offline Clickable Build
+> The app can be installed as a release APK, allowing users to tap and open the app without running a terminal or Metro server.
