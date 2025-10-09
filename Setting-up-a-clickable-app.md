@@ -17,7 +17,7 @@ Out of scope: backend integration, map, posts, navigation beyond a simple shared
 
 ***
 
-## Why These Choices
+## Design Decisions
 
 ### React Native + Expo
 - **Fast iteration** (hot reload).
@@ -37,8 +37,8 @@ Out of scope: backend integration, map, posts, navigation beyond a simple shared
 - Professors/judges can **tap an icon** and run the demo with the terminal closed.
 - We produce a **Release APK** that bundles JS (no Metro server).
 
-***
+### Two Android builds** for different needs:
+- Dev build (with Metro) for hot reload.
+- Release APK (bundled JS) for a no-terminal, tappable demo.
 
-## Design Decisions
 
-- **Project layout**
