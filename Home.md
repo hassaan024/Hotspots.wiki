@@ -9,7 +9,7 @@
 
 ---
 
-## Core Features (Planned)
+## Core Features
 
 Interactive Campus Map
 - Displays hotspots of user activity using a heatmap overlay.
