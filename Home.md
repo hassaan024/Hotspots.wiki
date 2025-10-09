@@ -11,9 +11,9 @@
 
 ## Core Features (Planned)
 
-Interactive Campus Map
-- Displays hotspots of user activity using a heatmap overlay.
-- Tap on a location to view recent posts.
+-Interactive Campus Map
+- > Displays hotspots of user activity using a heatmap overlay.
+- > Tap on a location to view recent posts.
 
 Post Content
 - Users can post photos with a caption.
@@ -32,9 +32,3 @@ Offline Clickable Build
 - Backend (planned): SQL-based API for storing and retrieving posts
 - Build System: Gradle + Expo Prebuild
 - Dev Tools: Android Studio Emulator, Node.js
-
-## Project Goals
-- Build a fully functional mobile app that runs locally without external hosting.
-- Demonstrate core navigation, posting, and map features in a stable release APK.
-- Document the development process clearly with one wiki page per user story.
-- Showcase teamwork through modular frontend/backend structure.
