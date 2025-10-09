@@ -1,4 +1,4 @@
-# 🧭 User Story: Navigating the App
+# User Story: Navigating the App
 
 > **Story:** As a user, I can navigate the app using a bottom navigation bar.
 
@@ -27,13 +27,3 @@
 - **Buttons for “Map” and “Posts”** placed on the right, styled as touchable text for now.  
 - Navigation is handled **inside `App.js`** using a `page` state to toggle between `MapPage` and `PostsPage`.  
 - Navbar is imported **once** in `App.js`, making it globally persistent.
-
-**File structure (relevant parts):**
-mobile_app/
-├── App.js
-├── components/
-│   └── Navbar.js
-├── pages/
-│   ├── MapPage.js
-│   └── PostsPage.js
-└── styles.js
