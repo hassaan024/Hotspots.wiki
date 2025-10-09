@@ -14,26 +14,23 @@
 Interactive Campus Map
 - Displays hotspots of user activity using a heatmap overlay.
 - Tap on a location to view recent posts.
-
 Post Content
 - Users can post photos with a caption.
 - Posts are tied to the user’s geolocation.
-
 Bottom Navigation Bar
 - Quickly navigate between Map and Posts pages.
 - Persistent across the app.
-
 Offline Clickable Build
 - The app can be installed as a release APK, allowing users to tap and open the app without running a terminal or Metro server.
 
-### Technology Stack
+## Technology Stack
 - Frontend: React Native (Expo)
 - Platform: Android (via Emulator)
 - Backend (planned): SQL-based API for storing and retrieving posts
 - Build System: Gradle + Expo Prebuild
 - Dev Tools: Android Studio Emulator, Node.js
 
-### Project Goals
+## Project Goals
 - Build a fully functional mobile app that runs locally without external hosting.
 - Demonstrate core navigation, posting, and map features in a stable release APK.
 - Document the development process clearly with one wiki page per user story.
