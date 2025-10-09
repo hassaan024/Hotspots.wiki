@@ -11,7 +11,7 @@
 
 ## Core Features
 
-Interactive Campus Map
+Interactive Map
 - Displays hotspots of user activity using a heatmap overlay.
 - Tap on a location to view recent posts.
 
