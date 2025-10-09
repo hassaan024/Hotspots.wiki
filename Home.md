@@ -1,10 +1,3 @@
-# 🧭 User Story: App Opens to a Landing Page
-
-**Story:**  
-> As a user, I can open the app and see a basic landing page.
-
----
-
 ## About the App
 - Hotspots is a mobile application that allows users to capture and view photos tied to specific locations on a shared map.  
 - The concept is inspired by location-based social platforms like Snap Map, but designed for a localized environment — for example, a university campus. 
@@ -31,4 +24,17 @@ Bottom Navigation Bar
 - Persistent across the app.
 
 Offline Clickable Build
-> The app can be installed as a release APK, allowing users to tap and open the app without running a terminal or Metro server.
+- The app can be installed as a release APK, allowing users to tap and open the app without running a terminal or Metro server.
+
+### Technology Stack
+- Frontend: React Native (Expo)
+- Platform: Android (via Emulator)
+- Backend (planned): SQL-based API for storing and retrieving posts
+- Build System: Gradle + Expo Prebuild
+- Dev Tools: Android Studio Emulator, Node.js
+
+### Project Goals
+- Build a fully functional mobile app that runs locally without external hosting.
+- Demonstrate core navigation, posting, and map features in a stable release APK.
+- Document the development process clearly with one wiki page per user story.
+- Showcase teamwork through modular frontend/backend structure.
