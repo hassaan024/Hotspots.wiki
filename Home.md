@@ -11,19 +11,19 @@
 
 ## Core Features (Planned)
 
-1. Interactive Campus Map
+Interactive Campus Map
 - Displays hotspots of user activity using a heatmap overlay.
 - Tap on a location to view recent posts.
 
-2. Post Content
+Post Content
 - Users can post photos with a caption.
 - Posts are tied to the user’s geolocation.
 
-3. Bottom Navigation Bar
+Bottom Navigation Bar
 - Quickly navigate between Map and Posts pages.
 - Persistent across the app.
 
-4. Offline Clickable Build
+Offline Clickable Build
 - The app can be installed as a release APK, allowing users to tap and open the app without running a terminal or Metro server.
 
 ## Technology Stack
