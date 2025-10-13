@@ -1,5 +1,4 @@
-Story: As a user, I have a posts page where I can view photos/videos shared by others in a feed layout
-
+## User Story: As a user, I have a posts page where I can view photos/videos shared by others in a feed layout
 
 ## Overview: 
 PostPage is a React Native screen that shows a list of posts from the backend. Each post has the username of the person who posted it and an image. The page also supports pull-to-refresh, so users can reload the latest posts easily.
