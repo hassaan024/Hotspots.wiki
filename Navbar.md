@@ -7,7 +7,7 @@
 ### Goals & Scope
 - Create a **reusable navbar component** at the bottom of the app.  
 - Add the project name **“Hotspots”** to the left side of the navbar.  
-- Add **“Map”** and **“Posts”** buttons on the right side of the navbar.  
+- Add **“Map”**, **“Posts”** and **“Logout”** buttons on the right side of the navbar.  
 - Implement **page routing** so that navigation is functional between pages.  
 - Ensure the navigation bar remains consistent across all screens.
 
