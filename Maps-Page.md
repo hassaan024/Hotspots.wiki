@@ -1,5 +1,5 @@
 # User Story: Viewing Posts on a Map
->## # #  Story: As a user, I can see a map of posts.
+> ### Story: As a user, I can see a map of posts.
 
 ---
 
