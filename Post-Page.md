@@ -21,5 +21,10 @@ PostPage is a React Native screen that shows a list of posts from the backend. E
 * Users can scroll vertically through the feed.
 * The component supports pull-to-refresh, allowing users to reload posts manually.
 
+## PostPage:
+* Each username has its own icon with a profile picture.
+* Each post has features such as "Likes", "Comments", and "Share".
+* Each post can have a caption and could be edited if needed.
+* Each post has a "Follow/Unfollow" button next to the username.
 
 
