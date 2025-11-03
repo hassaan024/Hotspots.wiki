@@ -36,4 +36,4 @@ It supports pull-to-refresh, lazy loading, and a blurred modal viewer when tappi
 
 * Fullscreen Viewer
 ** Displays selected media
-** Includes blurred background and placeholders for future like/comment/share buttons
+** Includes blurred background and like comment and a placeholder share button
