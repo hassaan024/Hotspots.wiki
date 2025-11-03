@@ -1,4 +1,4 @@
-## User story: As a user, I can Upload my photos and have them tied to a location.
+## Dev story: My features are fully integrated within the application.
 
 ### Note, most of what is here is mostly for dev debugging, the user never directly interacts with the database.
 
