@@ -1,6 +1,6 @@
 ## User story: As a user, I can Upload my photos and have them tied to a location.
 
-###Note, most of what is here is mostly for dev debugging, the user never directly interacts with the database.
+### Note, most of what is here is mostly for dev debugging, the user never directly interacts with the database.
 
 The database is a separate application from the app, the url is specified in the .env file.
 
