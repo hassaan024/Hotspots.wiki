@@ -16,6 +16,16 @@ Likes are stored seperatly from posts so it can track which user liked what post
 
 Comments are stored as a string tied to a postId.
 
+Schema are provided for reference:
+posts:
+<img width="2521" height="129" alt="image" src="https://github.com/user-attachments/assets/af2162e1-4b19-433a-9541-46bd10144973" />
+users:
+<img width="1230" height="70" alt="image" src="https://github.com/user-attachments/assets/cb7856af-e1de-41bb-afa4-c3d879065075" />
+<img width="797" height="84" alt="image" src="https://github.com/user-attachments/assets/63a78ba0-3cdc-4f87-bfa9-66cc0d6a679e" />
+comments:
+<img width="1971" height="133" alt="image" src="https://github.com/user-attachments/assets/6938eadc-eae0-47c7-af03-6e3bd6d37206" />
+postlikes:
+<img width="895" height="163" alt="image" src="https://github.com/user-attachments/assets/b3ef7964-5dfb-4523-803e-9533cea59cdc" />
 
 
 
