@@ -36,7 +36,7 @@ The PostsPage is a React Native screen that shows posts pulled from the backend.
 * Tap buttons to like, comment, or share.
 * You can also follow/unfollow users directly from their post header.
 
-## Feautes Summary:
+## Features Summary:
 * Media Feed - Shows posts (photos/videos) from all users
 * Pull to Refresh - Reloads the latest posts
 * Like Button - Lets users like/unlike posts
